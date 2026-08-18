@@ -4,7 +4,7 @@ I’m keeping them centered on what this JD is likely to test: **SQL Server admi
 
 Your resume already supports many of these areas, including SQL Server 2000–2025, Azure MI, Always On AG, FCI, backup/recovery, performance tuning, security, PowerShell, and production support. 
 
-# 100 Real-Time Scenario-Based SQL Server DBA Interview Questions & Answers
+# Total 300 Real-Time Scenario-Based SQL Server DBA Interview Questions & Answers
 
 ## 1. A production SQL Server suddenly becomes very slow. What will you do?
 
